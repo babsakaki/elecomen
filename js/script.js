@@ -2,8 +2,8 @@
   // پیش از انتشار، شماره واتساپ را با کد کشور و بدون + یا صفر ابتدایی وارد کنید.
   // نمونه قالب: 989121234567
   const CONFIG = {
-    whatsappNumber: "989000000000",
-    contactEmail: "info@example.com"
+    whatsappNumber: "989044746276",
+    contactEmail: "bab.sakaki@gmail.com"
   };
 
   const grid = document.getElementById("productGrid");
