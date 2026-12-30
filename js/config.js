@@ -2,7 +2,7 @@
    لینک‌های نمونه را با آدرس صفحات رسمی ELECOMEN جایگزین کنید. */
 window.ELECOMEN_CONFIG = {
   whatsappNumber: "989044746276",
-  contactEmail: "elecomen12@gmail.com",
+  contactEmail: "elecomen1@gmail.com",
   socials: {
     instagram: "https://www.instagram.com/elecomen1/",
     telegram: "https://t.me/elecomen",
